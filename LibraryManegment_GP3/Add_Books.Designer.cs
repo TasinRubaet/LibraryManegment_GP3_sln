@@ -34,13 +34,13 @@
             this.txt_edition = new System.Windows.Forms.TextBox();
             this.txt_addby = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
             this.num_ava_copy = new System.Windows.Forms.NumericUpDown();
             this.lbl_title = new System.Windows.Forms.Label();
             this.lbl_aut_name = new System.Windows.Forms.Label();
             this.lbl_isbn = new System.Windows.Forms.Label();
             this.lbl_edition = new System.Windows.Forms.Label();
             this.lbl_addby = new System.Windows.Forms.Label();
+            this.button2 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.num_ava_copy)).BeginInit();
             this.SuspendLayout();
             // 
@@ -112,19 +112,6 @@
             this.button1.UseVisualStyleBackColor = false;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
-            // button2
-            // 
-            this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.button2.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.button2.Location = new System.Drawing.Point(268, 440);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(138, 51);
-            this.button2.TabIndex = 7;
-            this.button2.Text = "Back";
-            this.button2.UseVisualStyleBackColor = false;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
             // num_ava_copy
             // 
             this.num_ava_copy.Location = new System.Drawing.Point(129, 274);
@@ -187,6 +174,19 @@
             this.lbl_addby.Text = "Enter Name";
             this.lbl_addby.Visible = false;
             // 
+            // button2
+            // 
+            this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.button2.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.button2.Location = new System.Drawing.Point(268, 440);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(138, 51);
+            this.button2.TabIndex = 7;
+            this.button2.Text = "Back";
+            this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
+            // 
             // Add_books
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -222,12 +222,12 @@
         private System.Windows.Forms.TextBox txt_edition;
         private System.Windows.Forms.TextBox txt_addby;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
         private System.Windows.Forms.NumericUpDown num_ava_copy;
         private System.Windows.Forms.Label lbl_title;
         private System.Windows.Forms.Label lbl_aut_name;
         private System.Windows.Forms.Label lbl_isbn;
         private System.Windows.Forms.Label lbl_edition;
         private System.Windows.Forms.Label lbl_addby;
+        private System.Windows.Forms.Button button2;
     }
 }
