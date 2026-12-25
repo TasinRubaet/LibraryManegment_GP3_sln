@@ -64,6 +64,12 @@
     <Compile Include="Admin_login.Designer.cs">
       <DependentUpon>Admin_login.cs</DependentUpon>
     </Compile>
+    <Compile Include="Assistant_Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Assistant_Dashboard.Designer.cs">
+      <DependentUpon>Assistant_Dashboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="Assistant_Login.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -92,6 +98,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Admin_login.resx">
       <DependentUpon>Admin_login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assistant_Dashboard.resx">
+      <DependentUpon>Assistant_Dashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Assistant_Login.resx">
       <DependentUpon>Assistant_Login.cs</DependentUpon>
