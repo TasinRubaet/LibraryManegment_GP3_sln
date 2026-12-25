@@ -44,5 +44,37 @@ namespace LibraryManegment_GP3
             frm_Login lg= new frm_Login();
             lg.Show();
         }
+        public void validation_reset() { 
+            lbl_pass_err.Visible = false;
+            lbl_uname_err.Visible=false;
+        }
+
+        public void val(string un, string pas)
+        {
+         
+            if (un == "")
+            {
+                lbl_uname_err.Visible=true;
+            }
+            if(pas == "")
+            {
+                lbl_pass_err.Visible=true;
+            }
+        }
+
+        private void btn_login_Click(object sender, EventArgs e)
+        {
+            validation_reset();
+            val(txt_uname.Text, txt_pass.Text);
+            if(txt_uname.Text =="admin" &&  txt_pass.Text == "1234")
+            {
+                MessageBox.Show("Login successful");
+            }
+            else
+            {
+                MessageBox.Show("Try again!!!");
+            }
+            
+        }
     }
 }
