@@ -103,9 +103,7 @@ namespace LibraryManegment_GP3
 
         private void button2_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            Librarian_Dashboard ld= new Librarian_Dashboard();
-            ld.Show();
+            this.Close();
         }
     }
 }
