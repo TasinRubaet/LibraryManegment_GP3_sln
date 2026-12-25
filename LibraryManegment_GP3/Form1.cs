@@ -20,7 +20,7 @@ namespace LibraryManegment_GP3
         private void btn_admin_login_Click(object sender, EventArgs e)
         {
             this.Hide();
-            Admin_login ad= new Admin_login();
+            Librarian_login ad= new Librarian_login();
             ad.Show();
 
         }
