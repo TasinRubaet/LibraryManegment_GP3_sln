@@ -66,6 +66,11 @@ namespace LibraryManegment_GP3
 
         private void txt_pass_MouseClick(object sender, MouseEventArgs e)
         {
+            
+        }
+
+        private void txt_pass_MouseClick_1(object sender, MouseEventArgs e)
+        {
             txt_pass.Text = "";
             txt_pass.PasswordChar = '*';
         }

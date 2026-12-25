@@ -104,6 +104,7 @@
             this.txt_pass.Size = new System.Drawing.Size(294, 28);
             this.txt_pass.TabIndex = 8;
             this.txt_pass.Text = "Password";
+            this.txt_pass.MouseClick += new System.Windows.Forms.MouseEventHandler(this.txt_pass_MouseClick_1);
             // 
             // txt_uname
             // 
