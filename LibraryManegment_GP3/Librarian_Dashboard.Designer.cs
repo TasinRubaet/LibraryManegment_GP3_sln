@@ -55,6 +55,7 @@
             this.btn_book_list.TabIndex = 1;
             this.btn_book_list.Text = "Book List";
             this.btn_book_list.UseVisualStyleBackColor = false;
+            this.btn_book_list.Click += new System.EventHandler(this.btn_book_list_Click);
             // 
             // btn_add_book
             // 
@@ -66,6 +67,7 @@
             this.btn_add_book.TabIndex = 2;
             this.btn_add_book.Text = "Add Book";
             this.btn_add_book.UseVisualStyleBackColor = false;
+            this.btn_add_book.Click += new System.EventHandler(this.btn_add_book_Click);
             // 
             // btn_add_assist
             // 
