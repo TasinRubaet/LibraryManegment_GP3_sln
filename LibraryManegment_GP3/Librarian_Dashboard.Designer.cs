@@ -87,6 +87,7 @@
             this.btn_exit.TabIndex = 4;
             this.btn_exit.Text = "Exit";
             this.btn_exit.UseVisualStyleBackColor = false;
+            this.btn_exit.Click += new System.EventHandler(this.btn_exit_Click);
             // 
             // Librarian_Dashboard
             // 

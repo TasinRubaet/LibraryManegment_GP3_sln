@@ -16,5 +16,14 @@ namespace LibraryManegment_GP3
         {
             InitializeComponent();
         }
+
+        private void btn_exit_Click(object sender, EventArgs e)
+        {
+            DialogResult result = MessageBox.Show("Do you want to Exit","Exit",MessageBoxButtons.YesNo);
+            if (result == DialogResult.Yes) {
+                this.Close();
+            }
+            
+        }
     }
 }
