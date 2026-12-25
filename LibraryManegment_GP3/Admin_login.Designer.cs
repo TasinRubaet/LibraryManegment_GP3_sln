@@ -34,6 +34,8 @@
             this.btn_login = new System.Windows.Forms.Button();
             this.btn_back = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.lbl_uname_err = new System.Windows.Forms.Label();
+            this.lbl_pass_err = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -51,7 +53,7 @@
             // txt_pass
             // 
             this.txt_pass.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txt_pass.Location = new System.Drawing.Point(102, 244);
+            this.txt_pass.Location = new System.Drawing.Point(102, 237);
             this.txt_pass.Name = "txt_pass";
             this.txt_pass.Size = new System.Drawing.Size(294, 28);
             this.txt_pass.TabIndex = 1;
@@ -68,6 +70,7 @@
             this.btn_login.TabIndex = 2;
             this.btn_login.Text = "Login";
             this.btn_login.UseVisualStyleBackColor = false;
+            this.btn_login.Click += new System.EventHandler(this.btn_login_Click);
             // 
             // btn_back
             // 
@@ -85,19 +88,43 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(134, 22);
+            this.pictureBox1.Location = new System.Drawing.Point(170, 38);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(225, 144);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
+            this.pictureBox1.Size = new System.Drawing.Size(136, 111);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // lbl_uname_err
+            // 
+            this.lbl_uname_err.AutoSize = true;
+            this.lbl_uname_err.ForeColor = System.Drawing.Color.Red;
+            this.lbl_uname_err.Location = new System.Drawing.Point(99, 163);
+            this.lbl_uname_err.Name = "lbl_uname_err";
+            this.lbl_uname_err.Size = new System.Drawing.Size(107, 16);
+            this.lbl_uname_err.TabIndex = 5;
+            this.lbl_uname_err.Text = "Enter UserName";
+            this.lbl_uname_err.Visible = false;
+            // 
+            // lbl_pass_err
+            // 
+            this.lbl_pass_err.AutoSize = true;
+            this.lbl_pass_err.ForeColor = System.Drawing.Color.Red;
+            this.lbl_pass_err.Location = new System.Drawing.Point(102, 219);
+            this.lbl_pass_err.Name = "lbl_pass_err";
+            this.lbl_pass_err.Size = new System.Drawing.Size(101, 16);
+            this.lbl_pass_err.TabIndex = 6;
+            this.lbl_pass_err.Text = "Enter Password";
+            this.lbl_pass_err.Visible = false;
             // 
             // Admin_login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(494, 505);
+            this.Controls.Add(this.lbl_pass_err);
+            this.Controls.Add(this.lbl_uname_err);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.btn_back);
             this.Controls.Add(this.btn_login);
@@ -119,5 +146,7 @@
         private System.Windows.Forms.Button btn_login;
         private System.Windows.Forms.Button btn_back;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Label lbl_uname_err;
+        private System.Windows.Forms.Label lbl_pass_err;
     }
 }
