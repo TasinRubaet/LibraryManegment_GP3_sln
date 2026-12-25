@@ -58,5 +58,47 @@ namespace LibraryManegment_GP3
         if(lbl_title.Visible == false && lbl_aut_name.Visible == false && lbl_isbn.Visible == false && lbl_edition.Visible == false && lbl_addby.Visible == false) return true;
         else{ return false;}
         }
+
+        public void val()
+        {
+            if (txt_titel.Text == "")
+            {
+                lbl_title.Visible = true;
+            }
+            if (txt_aut_name.Text == "")
+            {
+                lbl_aut_name.Visible = true;
+            }
+            if (txt_isbn.Text == "")
+            {
+                lbl_isbn.Visible = true;
+            }
+            if (txt_edition.Text == "")
+            {
+                lbl_edition.Visible = true;
+            }
+            if (txt_addby.Text == "")
+            {
+                lbl_addby.Visible = true;
+            }
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            err_reset();
+            val();
+            string t,isbn, aut, ed, ad;
+            t=lbl_title.Text;
+            isbn = txt_isbn.Text;
+            aut=txt_aut_name.Text;
+            ad = txt_addby.Text; 
+            ed=txt_edition.Text;
+            double nm= Convert.ToDouble(num_ava_copy.Text);
+
+            if(valid(t,isbn, aut, ed, ad) == true)
+            {
+                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by{ad}");//add to database
+            }
+        }
     }
 }

@@ -110,6 +110,7 @@
             this.button1.TabIndex = 6;
             this.button1.Text = "ADD";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // button2
             // 
@@ -204,6 +205,7 @@
             this.Controls.Add(this.txt_aut_name);
             this.Controls.Add(this.txt_titel);
             this.Name = "Add_books";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add_books";
             ((System.ComponentModel.ISupportInitialize)(this.num_ava_copy)).EndInit();
             this.ResumeLayout(false);

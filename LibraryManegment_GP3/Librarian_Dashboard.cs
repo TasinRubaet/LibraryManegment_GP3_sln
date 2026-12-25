@@ -34,6 +34,8 @@ namespace LibraryManegment_GP3
         private void btn_add_book_Click(object sender, EventArgs e)
         {
             this.Hide();
+            Add_books ab= new Add_books();
+            ab.Show();
         }
     }
 }
