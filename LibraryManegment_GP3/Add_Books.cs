@@ -88,7 +88,7 @@ namespace LibraryManegment_GP3
             err_reset();
             val();
             string t,isbn, aut, ed, ad;
-            t=lbl_title.Text;
+            t=txt_titel.Text;
             isbn = txt_isbn.Text;
             aut=txt_aut_name.Text;
             ad = txt_addby.Text; 
@@ -97,7 +97,7 @@ namespace LibraryManegment_GP3
 
             if(valid(t,isbn, aut, ed, ad) == true)
             {
-                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by{ad}");//add to database
+                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by:{ad}");//add to database
             }
         }
 
