@@ -61,12 +61,19 @@ namespace LibraryManegment_GP3
                 lbl_pass_err.Visible=true;
             }
         }
+        public bool valid(string un, string pas)
+        {
+            if (lbl_uname_err.Visible == false && lbl_pass_err.Visible == false) return true;
+            else { return false; }//validation
+        }
 
         private void btn_login_Click(object sender, EventArgs e)
         {
             validation_reset();
-            val(txt_uname.Text, txt_pass.Text);
-            if(txt_uname.Text =="admin" &&  txt_pass.Text == "1234")
+            string uname = txt_uname.Text;
+            string pass = txt_pass.Text;
+            val(uname, pass);
+            if(uname =="admin" &&  pass == "1234")//checking username and password from database
             {
                 MessageBox.Show("Login successful");
                 this.Hide();

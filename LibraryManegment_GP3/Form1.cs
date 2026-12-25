@@ -28,6 +28,8 @@ namespace LibraryManegment_GP3
         private void btn_librarian_login_Click(object sender, EventArgs e)
         {
             this.Hide();
+            Assistant_Login al = new Assistant_Login();
+            al.Show();
         }
     }
 }

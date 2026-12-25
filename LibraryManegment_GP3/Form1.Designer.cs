@@ -41,7 +41,7 @@
             this.btn_admin_login.Name = "btn_admin_login";
             this.btn_admin_login.Size = new System.Drawing.Size(200, 64);
             this.btn_admin_login.TabIndex = 0;
-            this.btn_admin_login.Text = "Admin Login";
+            this.btn_admin_login.Text = "Librarian Login";
             this.btn_admin_login.UseVisualStyleBackColor = true;
             this.btn_admin_login.Click += new System.EventHandler(this.btn_admin_login_Click);
             // 
@@ -62,7 +62,7 @@
             this.btn_librarian_login.Name = "btn_librarian_login";
             this.btn_librarian_login.Size = new System.Drawing.Size(200, 64);
             this.btn_librarian_login.TabIndex = 2;
-            this.btn_librarian_login.Text = "Librarian Login";
+            this.btn_librarian_login.Text = "Librarian Assistant Login";
             this.btn_librarian_login.UseVisualStyleBackColor = true;
             this.btn_librarian_login.Click += new System.EventHandler(this.btn_librarian_login_Click);
             // 
