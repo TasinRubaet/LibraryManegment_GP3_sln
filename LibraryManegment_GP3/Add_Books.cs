@@ -100,5 +100,12 @@ namespace LibraryManegment_GP3
                 MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by{ad}");//add to database
             }
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Librarian_Dashboard ld= new Librarian_Dashboard();
+            ld.Show();
+        }
     }
 }
