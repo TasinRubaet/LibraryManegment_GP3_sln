@@ -27,7 +27,7 @@ namespace LibraryManegment_GP3
 
         private void btn_librarian_login_Click(object sender, EventArgs e)
         {
-
+            this.Hide();
         }
     }
 }

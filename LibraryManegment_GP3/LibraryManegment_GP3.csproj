@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{09CDD696-8BCF-EA64-A58B-265B9D75EFB6}</ProjectGuid>
+    <ProjectGuid>{D0A6B69C-6B26-44ED-A95B-1F552D2917FC}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>LibraryManegment_GP3</RootNamespace>
     <AssemblyName>LibraryManegment_GP3</AssemblyName>
@@ -64,6 +64,12 @@
     <Compile Include="Admin_login.Designer.cs">
       <DependentUpon>Admin_login.cs</DependentUpon>
     </Compile>
+    <Compile Include="Assistant_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Assistant_Login.Designer.cs">
+      <DependentUpon>Assistant_Login.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -86,6 +92,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Admin_login.resx">
       <DependentUpon>Admin_login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assistant_Login.resx">
+      <DependentUpon>Assistant_Login.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
