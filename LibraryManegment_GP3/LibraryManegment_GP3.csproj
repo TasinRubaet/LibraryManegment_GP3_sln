@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Add_assist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_assist.Designer.cs">
+      <DependentUpon>Add_assist.cs</DependentUpon>
+    </Compile>
     <Compile Include="Add_Books.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -72,6 +78,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Add_assist.resx">
+      <DependentUpon>Add_assist.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Add_Books.resx">
       <DependentUpon>Add_Books.cs</DependentUpon>
     </EmbeddedResource>

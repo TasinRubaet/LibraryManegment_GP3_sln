@@ -41,7 +41,7 @@
             this.label1.Font = new System.Drawing.Font("Verdana", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(231, 56);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(116, 41);
+            this.label1.Size = new System.Drawing.Size(112, 40);
             this.label1.TabIndex = 0;
             this.label1.Text = "Hello";
             // 
@@ -78,6 +78,7 @@
             this.btn_add_assist.TabIndex = 3;
             this.btn_add_assist.Text = "Add Assistent";
             this.btn_add_assist.UseVisualStyleBackColor = true;
+            this.btn_add_assist.Click += new System.EventHandler(this.btn_add_assist_Click);
             // 
             // btn_exit
             // 
