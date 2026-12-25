@@ -1,6 +1,6 @@
 ﻿namespace LibraryManegment_GP3
 {
-    partial class Admin_login
+    partial class Librarian_login
     {
         /// <summary>
         /// Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Admin_login));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Librarian_login));
             this.txt_uname = new System.Windows.Forms.TextBox();
             this.txt_pass = new System.Windows.Forms.TextBox();
             this.btn_login = new System.Windows.Forms.Button();
@@ -118,7 +118,7 @@
             this.lbl_pass_err.Text = "Enter Password";
             this.lbl_pass_err.Visible = false;
             // 
-            // Admin_login
+            // Librarian_login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -130,9 +130,9 @@
             this.Controls.Add(this.btn_login);
             this.Controls.Add(this.txt_pass);
             this.Controls.Add(this.txt_uname);
-            this.Name = "Admin_login";
+            this.Name = "Librarian_login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Admin_login";
+            this.Text = "Librarian login";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
