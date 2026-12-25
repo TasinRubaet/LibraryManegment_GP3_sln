@@ -16,5 +16,13 @@ namespace LibraryManegment_GP3
         {
             InitializeComponent();
         }
+
+        private void btn_admin_login_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Admin_login ad= new Admin_login();
+            ad.Show();
+
+        }
     }
 }
