@@ -37,5 +37,12 @@ namespace LibraryManegment_GP3
             Add_books ab= new Add_books();
             ab.Show();
         }
+
+        private void btn_add_assist_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Add_assist aa = new Add_assist();
+            aa.Show();
+        }
     }
 }

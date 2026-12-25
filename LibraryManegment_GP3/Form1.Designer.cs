@@ -64,6 +64,7 @@
             this.btn_librarian_login.TabIndex = 2;
             this.btn_librarian_login.Text = "Librarian Login";
             this.btn_librarian_login.UseVisualStyleBackColor = true;
+            this.btn_librarian_login.Click += new System.EventHandler(this.btn_librarian_login_Click);
             // 
             // label1
             // 
