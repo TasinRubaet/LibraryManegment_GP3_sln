@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{09CDD696-8BCF-EA64-A58B-265B9D75EFB6}</ProjectGuid>
+    <ProjectGuid>{D0A6B69C-6B26-44ED-A95B-1F552D2917FC}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>LibraryManegment_GP3</RootNamespace>
     <AssemblyName>LibraryManegment_GP3</AssemblyName>
