@@ -69,6 +69,9 @@ namespace LibraryManegment_GP3
             if(txt_uname.Text =="admin" &&  txt_pass.Text == "1234")
             {
                 MessageBox.Show("Login successful");
+                this.Hide();
+                Librarian_Dashboard ld= new Librarian_Dashboard();
+                ld.Show();
             }
             else
             {
