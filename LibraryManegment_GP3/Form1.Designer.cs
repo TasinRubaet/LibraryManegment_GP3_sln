@@ -43,6 +43,7 @@
             this.btn_admin_login.TabIndex = 0;
             this.btn_admin_login.Text = "Admin Login";
             this.btn_admin_login.UseVisualStyleBackColor = true;
+            this.btn_admin_login.Click += new System.EventHandler(this.btn_admin_login_Click);
             // 
             // btn_member_login
             // 
@@ -79,7 +80,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.ClientSize = new System.Drawing.Size(494, 504);
+            this.ClientSize = new System.Drawing.Size(494, 505);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btn_librarian_login);
             this.Controls.Add(this.btn_member_login);
