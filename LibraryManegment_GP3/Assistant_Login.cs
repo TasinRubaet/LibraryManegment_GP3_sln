@@ -48,6 +48,9 @@ namespace LibraryManegment_GP3
             if (valid(uname, pass)==true && uname=="asdf" && pass=="1234")
             {
                 MessageBox.Show("Login Successful");
+                this.Hide();
+                Assistant_Dashboard ad = new Assistant_Dashboard();
+                ad.Show();
             }
 
         }
