@@ -50,9 +50,9 @@ namespace LibraryManegment_GP3
             }
             
         }
-        public bool valid(string un, string pas)
+        public bool valid(string un, string pas, string id)
         {
-            if (lbl_uname_err.Visible == false && lbl_pass_err.Visible == false ) return true;
+            if (lbl_uname_err.Visible == false && lbl_pass_err.Visible == false && lbl_id_err.Visible == false) return true;
             else { return false; }
         }
 
@@ -63,8 +63,8 @@ namespace LibraryManegment_GP3
         string pass = txt_pass_ass.Text;
         string id = txt_id_ass.Text;
             validation_reset();
-            val(uname, pass );
-            if(valid(uname, pass)==true)
+            val(uname, pass, id);
+            if(valid(uname, pass, id)==true)
             {
                 SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
