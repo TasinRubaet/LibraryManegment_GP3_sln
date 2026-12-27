@@ -58,8 +58,8 @@ namespace LibraryManegment_GP3
         private void btn_back_Click(object sender, EventArgs e)
         {
             this.Hide();
-            frm_Login lg = new frm_Login();
-            lg.Show();
+            LoginForm lf = new LoginForm();
+            lf.Show(); 
         }
 
         private void txt_uname_MouseClick(object sender, MouseEventArgs e)
