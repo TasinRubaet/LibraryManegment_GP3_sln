@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace LibraryManegment_GP3
 {
@@ -73,7 +74,15 @@ namespace LibraryManegment_GP3
             string uname = txt_uname.Text;
             string pass = txt_pass.Text;
             val(uname, pass);
-            if(uname =="admin" &&  pass == "1234")//checking username and password from database
+            SqlConnection con = new SqlConnection();
+            con.ConnectionString = "Data Source=TASIN\\SQLEXPRESS;Initial Catalog=LibraryManegmentDb;Integrated Security=True;";
+            SqlCommand cmd = new SqlCommand();
+            cmd.Connection = con;
+            cmd.CommandText = "select * from Librarian where LibrarianName='" + uname + "' and LPassword='" + pass + "'";
+            SqlDataAdapter da = new SqlDataAdapter(cmd);
+            DataSet ds= new DataSet();
+            da.Fill(ds);
+            if (ds.Tables[0].Rows.Count != 0)
             {
                 MessageBox.Show("Login successful");
                 this.Hide();
