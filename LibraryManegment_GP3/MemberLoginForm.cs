@@ -41,7 +41,7 @@ namespace LibraryManegment_GP3
 
             else
             {
-                SqlConnection  conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;Encrypt=True;");
+                SqlConnection  conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
                 conn.Open();
                 string query = "SELECT * FROM MEMBER1 WHERE InstitutionID = '" + txtid.Text + "' AND Password = '" + txtpass.Text + "'";
                 SqlCommand cmd = new SqlCommand(query, conn);
