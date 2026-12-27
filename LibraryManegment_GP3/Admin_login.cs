@@ -75,7 +75,7 @@ namespace LibraryManegment_GP3
             string pass = txt_pass.Text;
             val(uname, pass);
             SqlConnection con = new SqlConnection();
-            con.ConnectionString = "Data Source=TASIN\\SQLEXPRESS;Initial Catalog=LibraryManegmentDb;Integrated Security=True;";
+            con.ConnectionString = "Data Source=LAPTOP-8V6019DT\\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;";
             SqlCommand cmd = new SqlCommand();
             cmd.Connection = con;
             cmd.CommandText = "select * from Librarian where LibrarianName='" + uname + "' and LPassword='" + pass + "'";
