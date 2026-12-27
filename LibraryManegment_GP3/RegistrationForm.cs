@@ -74,7 +74,7 @@ namespace LibraryManegment_GP3
                     degree += ", PhD";
                 pass = txtpass.Text;
 
-                SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
+                SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
                 string query = "INSERT INTO MEMBER1(MemberName,MemberType,InstitutionID,Department,Degree,Password) VALUES('"+name+"','"+member+"','"+id+"','"+dept+"','"+degree+"','"+pass+"')";
                 SqlCommand cmd = new SqlCommand(query, conn);

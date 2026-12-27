@@ -41,7 +41,7 @@ namespace LibraryManegment_GP3
 
             else
             {
-                SqlConnection  conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
+                SqlConnection  conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
                 string query = "SELECT * FROM MEMBER1 WHERE InstitutionID = '" + txtid.Text + "' AND Password = '" + txtpass.Text + "'";
                 SqlCommand cmd = new SqlCommand(query, conn);
@@ -53,8 +53,8 @@ namespace LibraryManegment_GP3
                 {
                     string name = ds.Tables[0].Rows[0]["MemberName"].ToString();
 
-                    //MemberDashboardForm md = new MemberDashboardForm(name);
-                   // md.Show();
+                    MemberDashboardForm md = new MemberDashboardForm(name);
+                    md.Show();
                     this.Hide();
                 }
                 else
