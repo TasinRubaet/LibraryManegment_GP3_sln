@@ -52,7 +52,12 @@ namespace LibraryManegment_GP3
 
         private void btnBookList_Click(object sender, EventArgs e)
         {
-
+            this.Hide();
+            using (Add_books ab = new Add_books())
+            {
+                ab.ShowDialog();
+            }
+            this.Show();
         }
     }
 }
