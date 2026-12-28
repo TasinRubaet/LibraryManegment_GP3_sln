@@ -52,8 +52,9 @@ namespace LibraryManegment_GP3
                 if(ds.Tables[0].Rows.Count > 0)
                 {
                     string name = ds.Tables[0].Rows[0]["MemberName"].ToString();
+                    string id = ds.Tables[0].Rows[0]["InstitutionID"].ToString();
 
-                    MemberDashboardForm md = new MemberDashboardForm(name);
+                    MemberDashboardForm md = new MemberDashboardForm(name,id);
                     md.Show();
                     this.Hide();
                 }

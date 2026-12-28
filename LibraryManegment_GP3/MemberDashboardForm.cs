@@ -12,13 +12,14 @@ namespace LibraryManegment_GP3
 {
     public partial class MemberDashboardForm : Form
     {
-        string MemberName;
-        public MemberDashboardForm(string name)
+        string MemberName, MemberID;
+        public MemberDashboardForm(string name , string id)
         {
             InitializeComponent();
 
             lblName.Text = name;
             MemberName = name; 
+            MemberID = id;
 
         }
 
@@ -39,7 +40,7 @@ namespace LibraryManegment_GP3
 
         private void btnBorrowBooks_Click(object sender, EventArgs e)
         {
-            BookBorrowForm bb = new BookBorrowForm(MemberName);
+            BookBorrowForm bb = new BookBorrowForm(MemberName, MemberID);
             bb.Show();
             this.Hide();
         }
