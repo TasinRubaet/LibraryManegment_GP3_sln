@@ -44,19 +44,19 @@ namespace LibraryManegment_GP3
             if (txtname.Text == "")
                 lblerrorname.Text = "Please Enter Name";
 
-            if (comboBox1.Text == "")
+            else if (comboBox1.Text == "")
                 lblerrormember.Text = "Please Select Member Type";
 
-            if (txtid.Text == "")
+            else if (txtid.Text == "")
                 lblerrorid.Text = "Please Enter Institution ID";
 
-            if (comboBox2.Text == "")
+            else if (comboBox2.Text == "")
                 lblerrordept.Text = "Please Select Department";
 
-            if (cbBSc.Checked == false && cbMSc.Checked == false && cbPhD.Checked == false)
+            else if (cbBSc.Checked == false && cbMSc.Checked == false && cbPhD.Checked == false)
                 lblerrordegree.Text = "Please Select Degree";
 
-            if (txtpass.Text == "")
+            else if (txtpass.Text == "")
                 lblerrorpass.Text = "Please Enter Password";
                 
 
