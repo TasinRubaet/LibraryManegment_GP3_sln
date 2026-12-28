@@ -85,6 +85,7 @@
             this.btnBookList.TabIndex = 23;
             this.btnBookList.Text = "Book List";
             this.btnBookList.UseVisualStyleBackColor = false;
+            this.btnBookList.Click += new System.EventHandler(this.btnBookList_Click);
             // 
             // btnExit
             // 
@@ -114,7 +115,7 @@
             this.Controls.Add(this.label1);
             this.Name = "MemberDashboardForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "MemberDashboardForm";
+            this.Text = "Member Dashboard ";
             this.Load += new System.EventHandler(this.MemberDashboardForm_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
