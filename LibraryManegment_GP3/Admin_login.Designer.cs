@@ -133,6 +133,7 @@
             this.Name = "Librarian_login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Librarian login";
+            this.Load += new System.EventHandler(this.Librarian_login_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

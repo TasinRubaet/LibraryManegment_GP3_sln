@@ -106,6 +106,7 @@
             this.Name = "Librarian_Dashboard";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Librarian_Dashboard";
+            this.Load += new System.EventHandler(this.Librarian_Dashboard_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

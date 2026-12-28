@@ -68,7 +68,7 @@ namespace LibraryManegment_GP3
             {
                 SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
-                string query = "INSERT INTO ASSISTANT(AssistantName, APassword, AddedBy) VALUES('" + uname + "','" + pass + "','" + id + "')";
+                string query = "INSERT INTO ASSISTANT1(AssistantName,AddedBy, Password) VALUES('" + uname + "','" + id + "','" + pass + "')";
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.ExecuteNonQuery();
                 MessageBox.Show("Assistant Added Successfully");

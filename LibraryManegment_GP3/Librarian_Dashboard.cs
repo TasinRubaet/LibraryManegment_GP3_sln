@@ -28,6 +28,7 @@ namespace LibraryManegment_GP3
 
         private void btn_book_list_Click(object sender, EventArgs e)
         {
+
             this.Hide();
         }
 
@@ -46,6 +47,11 @@ namespace LibraryManegment_GP3
             this.Hide();
             Add_assist aa = new Add_assist();
             aa.Show();
+        }
+
+        private void Librarian_Dashboard_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
