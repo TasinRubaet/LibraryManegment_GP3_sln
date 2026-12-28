@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -45,12 +46,24 @@ namespace LibraryManegment_GP3
             validation_reset();
             string uname = txt_uname.Text;
             string pass = txt_pass.Text;
-            if (valid(uname, pass)==true && uname=="asdf" && pass=="1234")
+            SqlConnection con = new SqlConnection();
+            con.ConnectionString = "Data Source=LAPTOP-8V6019DT\\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;";
+            SqlCommand cmd = new SqlCommand();
+            cmd.Connection = con;
+            cmd.CommandText = "select * from Librarian where LibrarianName='" + uname + "' and LPassword='" + pass + "'";
+            SqlDataAdapter da = new SqlDataAdapter(cmd);
+            DataSet ds = new DataSet();
+            da.Fill(ds);
+            if (ds.Tables[0].Rows.Count != 0)
             {
                 MessageBox.Show("Login Successful");
                 this.Hide();
                 Assistant_Dashboard ad = new Assistant_Dashboard();
                 ad.Show();
+            }
+            else
+            {
+                MessageBox.Show("Invalid Username or Password");
             }
 
         }
