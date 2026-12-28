@@ -57,6 +57,11 @@ namespace LibraryManegment_GP3
 
         }
 
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
         private void btnBack_Click(object sender, EventArgs e)
         {
             MemberDashboardForm md = new MemberDashboardForm(MemberName, MemberID);

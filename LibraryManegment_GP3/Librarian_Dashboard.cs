@@ -29,12 +29,12 @@ namespace LibraryManegment_GP3
         private void btn_book_list_Click(object sender, EventArgs e)
         {
 
-/*            this.Hide();
-            using (BookList ab = new BookList())
+            this.Hide();
+            using (Librarian_booklist ab= new Librarian_booklist())
             {
                 ab.ShowDialog();
             }
-            this.Show();*/
+            this.Show();
         }
 
         private void btn_add_book_Click(object sender, EventArgs e)
