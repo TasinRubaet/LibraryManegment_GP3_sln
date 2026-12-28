@@ -56,7 +56,7 @@ namespace LibraryManegment_GP3
             lbl_edition.Visible = false;
             lbl_addby.Visible = false;
         }
-        public bool valid(string t, string aut, string isbn, string ed, string ad) {
+        public bool valid(string t, string aut, string isbn, string ed, int ad) {
         if(lbl_title.Visible == false && lbl_aut_name.Visible == false && lbl_isbn.Visible == false && lbl_edition.Visible == false && lbl_addby.Visible == false) return true;
         else{ return false;}
         }
