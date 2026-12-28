@@ -2,11 +2,13 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Xml.Linq;
 
 namespace LibraryManegment_GP3
 {
@@ -97,7 +99,12 @@ namespace LibraryManegment_GP3
 
             if(valid(t,isbn, aut, ed, ad) == true)
             {
-                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by:{ad}");//add to database
+
+                SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
+                conn.Open();
+                string query = "INSERT INTO BOOK(Title, AuthorName, ISBN, Edition, NOC, AddedBy) VALUES('" + t + "','" + aut + "','" + isbn + "','" + ed + "','" + nm + "','" + ad + "')";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.ExecuteNonQuery();
             }
         }
 
