@@ -83,6 +83,7 @@ namespace LibraryManegment_GP3
             DataSet ds= new DataSet();
             da.Fill(ds);
             if (ds.Tables[0].Rows.Count != 0)
+            //if(valid(uname, pass) == true && uname == "asdf" && pass == "1234")
             {
                 MessageBox.Show("Login successful");
                 this.Hide();
