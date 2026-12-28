@@ -56,7 +56,7 @@ namespace LibraryManegment_GP3
             lbl_edition.Visible = false;
             lbl_addby.Visible = false;
         }
-        public bool valid(string t, string aut, string isbn, string ed, string ad) {
+        public bool valid(string t, string aut, string isbn, string ed, int ad) {
         if(lbl_title.Visible == false && lbl_aut_name.Visible == false && lbl_isbn.Visible == false && lbl_edition.Visible == false && lbl_addby.Visible == false) return true;
         else{ return false;}
         }
@@ -90,7 +90,7 @@ namespace LibraryManegment_GP3
             err_reset();
             val();
             string t,isbn, aut, ed;
-            int ad
+            int ad;
             t=txt_titel.Text;
             isbn = txt_isbn.Text;
             aut=txt_aut_name.Text;
@@ -108,7 +108,7 @@ namespace LibraryManegment_GP3
 
                 MessageBox.Show($"Book Title:{t}\nISBN:{isbn}");//add to database
             }
-            else if(valid(t,isbn, aut, ed,ad)) == true && rb_ass.Checked)
+            else if(valid(t,isbn, aut, ed,ad) == true && rb_ass.Checked)
             {
                 SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
