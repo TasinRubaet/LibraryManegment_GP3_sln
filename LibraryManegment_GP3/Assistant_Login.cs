@@ -47,10 +47,10 @@ namespace LibraryManegment_GP3
             string uname = txt_uname.Text;
             string pass = txt_pass.Text;
             SqlConnection con = new SqlConnection();
-            con.ConnectionString = "Data Source=LAPTOP-8V6019DT\\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;";
+            con.ConnectionString = "Data Source=FUAD_KHAN\\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;";
             SqlCommand cmd = new SqlCommand();
             cmd.Connection = con;
-            cmd.CommandText = "select * from Librarian where LibrarianName='" + uname + "' and LPassword='" + pass + "'";
+            cmd.CommandText = "select * from ASSISTANT1 where AssistantName='" + uname + "' and Password='" + pass + "'";
             SqlDataAdapter da = new SqlDataAdapter(cmd);
             DataSet ds = new DataSet();
             da.Fill(ds);
