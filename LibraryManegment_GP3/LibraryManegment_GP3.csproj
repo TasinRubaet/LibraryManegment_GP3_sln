@@ -94,12 +94,6 @@
     <Compile Include="BorrowSuccessfulForm.Designer.cs">
       <DependentUpon>BorrowSuccessfulForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Form1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
-    </Compile>
     <Compile Include="Librarian_booklist.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -173,9 +167,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="BorrowSuccessfulForm.resx">
       <DependentUpon>BorrowSuccessfulForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Librarian_booklist.resx">
       <DependentUpon>Librarian_booklist.cs</DependentUpon>

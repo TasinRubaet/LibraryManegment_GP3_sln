@@ -92,6 +92,7 @@
             this.Controls.Add(this.btn_view);
             this.Controls.Add(this.dataGridView1);
             this.Name = "Librarian_booklist";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Librarian_booklist";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);

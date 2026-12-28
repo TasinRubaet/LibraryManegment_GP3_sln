@@ -56,7 +56,66 @@ namespace LibraryManegment_GP3
 
         private void btnBorrowBooks_Click(object sender, EventArgs e)
         {
+            if(SelectedISBN == "")
+            {
+                MessageBox.Show("Please Search a Book First");
+            }
+            else if(dateTimePicker1.Value.Date < DateTime.Today)
+            {
+                MessageBox.Show("Invalid Borrow Date");
+            }
+            else if(dateTimePicker2.Value.Date <= dateTimePicker1.Value.Date)
+            {
+                MessageBox.Show("Invalid Return Date");
+            }
+            else
+            {
+                SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
+                conn.Open();
 
+                SqlTransaction trans = conn.BeginTransaction();
+
+                try
+                {
+                    string query = "UPDATE BOOK2 SET AvailableCopies = AvailableCopies - 1 WHERE ISBN = '" + SelectedISBN + "' AND AvailableCopies > 0";
+                    SqlCommand cmd = new SqlCommand(query, conn, trans);
+                    int result = cmd.ExecuteNonQuery();
+
+                    if (result > 0)
+                    {
+                        string query2 = "INSERT INTO BORROWRECORD (BorrowerID, BookISBN, BorrowDate, ReturnDate) VALUES('"+MemberID+"','"+SelectedISBN+"','"+dateTimePicker1.Value.Date+"','"+dateTimePicker2.Value.Date+"')";
+                        SqlCommand cmd2 = new SqlCommand(query2, conn, trans);
+                        cmd2.ExecuteNonQuery();
+                        trans.Commit();
+
+                        MessageBox.Show("Book Borrow Successful");
+
+                        SelectedISBN = "";
+                        txtBname.Text = "";
+                        lblBookFoundError.Text = "";
+
+                    }
+                    else
+                    {
+                        trans.Rollback();
+                        MessageBox.Show("No Copies Available!");
+
+                    }
+                }
+                catch(Exception ex)
+                {
+                    if(conn.State == ConnectionState.Open)
+                    {
+                        try
+                        {
+                            trans.Rollback();
+                        }
+                        catch { }
+                    }
+                    MessageBox.Show(ex.Message);
+                }
+                conn.Close();
+            }
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -71,7 +130,7 @@ namespace LibraryManegment_GP3
             }
             else
             {
-                SqlConnection conn = new SqlConnection();
+                SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
                 string query = "SELECT * FROM BOOK2 WHERE Title = '"+txtBname.Text+"' OR ISBN = '"+txtBname.Text+"'";
                 SqlCommand cmd = new SqlCommand(query, conn);

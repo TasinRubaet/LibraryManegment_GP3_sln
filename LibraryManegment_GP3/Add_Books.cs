@@ -101,7 +101,7 @@ namespace LibraryManegment_GP3
             {
                 SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
-                string query = "INSERT INTO BOOK2(Title, AuthorName, ISBN, Edition, AvailableCopies, AddedBy)  VALUES('" + t + "','" + aut + "','" + isbn + "','" + ed + "','" + nm + "','" + ad + "')";
+                string query = "INSERT INTO BOOK2(Title, AuthorName, ISBN, Edition, AvailableCopies, AddedByLID)  VALUES('" + t + "','" + aut + "','" + isbn + "','" + ed + "','" + nm + "','" + ad + "')";
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.ExecuteNonQuery();
 
@@ -112,6 +112,11 @@ namespace LibraryManegment_GP3
         private void button2_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void txt_addby_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

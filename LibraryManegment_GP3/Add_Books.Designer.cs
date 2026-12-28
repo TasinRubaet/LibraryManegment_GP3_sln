@@ -99,6 +99,7 @@
             this.txt_addby.Text = "Added By";
             this.txt_addby.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txt_addby.MouseClick += new System.Windows.Forms.MouseEventHandler(this.txt_addby_MouseClick);
+            this.txt_addby.TextChanged += new System.EventHandler(this.txt_addby_TextChanged);
             // 
             // button1
             // 
