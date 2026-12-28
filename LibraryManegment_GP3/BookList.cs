@@ -20,7 +20,7 @@ namespace LibraryManegment_GP3
 
         private void button1_Click(object sender, EventArgs e)
         {
-            SqlConnection conn = new SqlConnection(@"");
+            SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
             conn.Open();
             string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK";
             SqlCommand cmd = new SqlCommand(query, conn);
@@ -34,7 +34,7 @@ namespace LibraryManegment_GP3
 
         private void button1_Click_1(object sender, EventArgs e)
         {
-            SqlConnection conn = new SqlConnection(@"");
+            SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
             conn.Open();
             string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK";
             SqlCommand cmd = new SqlCommand(query, conn);

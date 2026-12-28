@@ -29,6 +29,11 @@ namespace LibraryManegment_GP3
         private void btn_book_list_Click(object sender, EventArgs e)
         {
             this.Hide();
+            using (BookList ab = new BookList())
+            {
+                ab.ShowDialog();
+            }
+            this.Show();
         }
 
         private void btn_add_book_Click(object sender, EventArgs e)
