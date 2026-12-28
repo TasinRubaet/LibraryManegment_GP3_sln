@@ -105,6 +105,7 @@ namespace LibraryManegment_GP3
                 string query = "INSERT INTO BOOK(Title, AuthorName, ISBN, Edition, NOC, AddedBy) VALUES('" + t + "','" + aut + "','" + isbn + "','" + ed + "','" + nm + "','" + ad + "')";
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.ExecuteNonQuery();
+                MessageBox.Show("Book Added Successfully");
             }
         }
 
