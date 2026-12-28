@@ -54,6 +54,11 @@ namespace LibraryManegment_GP3
             this.Hide();
         }
 
+        private void btnBorrowBooks_Click(object sender, EventArgs e)
+        {
+
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
             SelectedISBN = "";
@@ -68,7 +73,7 @@ namespace LibraryManegment_GP3
             {
                 SqlConnection conn = new SqlConnection();
                 conn.Open();
-                string query = "SELECT * FROM BOOK WHERE Title = '"+txtBname.Text+"' OR ISBN = '"+txtBname.Text+"'";
+                string query = "SELECT * FROM BOOK2 WHERE Title = '"+txtBname.Text+"' OR ISBN = '"+txtBname.Text+"'";
                 SqlCommand cmd = new SqlCommand(query, conn);
                 SqlDataAdapter adp = new SqlDataAdapter(cmd);
                 DataSet ds = new DataSet();

@@ -101,6 +101,7 @@
             this.btnBorrowBooks.TabIndex = 23;
             this.btnBorrowBooks.Text = "Confirm Borrow";
             this.btnBorrowBooks.UseVisualStyleBackColor = false;
+            this.btnBorrowBooks.Click += new System.EventHandler(this.btnBorrowBooks_Click);
             // 
             // lblBookFoundError
             // 

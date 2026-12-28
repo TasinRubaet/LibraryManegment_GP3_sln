@@ -13,16 +13,21 @@ namespace LibraryManegment_GP3
 {
     public partial class BookList : Form
     {
-        public BookList()
+        string MemberName, MemberID;
+        public BookList(string name, string id)
         {
             InitializeComponent();
+
+            MemberName = name;
+            MemberID = id; 
+
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
+            SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
             conn.Open();
-            string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK";
+            string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK2";
             SqlCommand cmd = new SqlCommand(query, conn);
             SqlDataAdapter adp = new SqlDataAdapter(cmd);
             DataSet ds = new DataSet();
@@ -34,7 +39,7 @@ namespace LibraryManegment_GP3
 
         private void button1_Click_1(object sender, EventArgs e)
         {
-            SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
+            SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
             conn.Open();
             string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK2";
             SqlCommand cmd = new SqlCommand(query, conn);
@@ -44,6 +49,19 @@ namespace LibraryManegment_GP3
             DataTable dt = ds.Tables[0];
             dataGridView1.DataSource = dt;
             dataGridView1.AutoGenerateColumns = true;
+        }
+
+        private void btnExit_Click(object sender, EventArgs e)
+        {
+            Close();
+
+        }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            MemberDashboardForm md = new MemberDashboardForm(MemberName, MemberID);
+            md.Show();
+            this.Hide();
         }
     }
 }
