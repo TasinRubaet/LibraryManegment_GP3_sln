@@ -36,7 +36,7 @@ namespace LibraryManegment_GP3
         {
             SqlConnection conn = new SqlConnection(@"Data Source=LAPTOP-8V6019DT\SQLEXPRESS;Initial Catalog=LMSDB;Integrated Security=True;");
             conn.Open();
-            string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK";
+            string query = "SELECT Title, AuthorName, ISBN, Edition, AvailableCopies FROM BOOK2";
             SqlCommand cmd = new SqlCommand(query, conn);
             SqlDataAdapter adp = new SqlDataAdapter(cmd);
             DataSet ds = new DataSet();

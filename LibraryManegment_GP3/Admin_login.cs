@@ -78,7 +78,7 @@ namespace LibraryManegment_GP3
             con.ConnectionString = "Data Source=FUAD_KHAN\\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;";
             SqlCommand cmd = new SqlCommand();
             cmd.Connection = con;
-            cmd.CommandText = "select * from LIBRARIAN1 where LibrarianName='" + uname + "' and Password='" + pass + "'";
+            cmd.CommandText = "select * from LIBRARIAN2 where LibrarianName='" + uname + "' and Password='" + pass + "'";
             SqlDataAdapter da = new SqlDataAdapter(cmd);
             DataSet ds= new DataSet();
             da.Fill(ds);
