@@ -41,6 +41,8 @@
             this.lbl_edition = new System.Windows.Forms.Label();
             this.lbl_addby = new System.Windows.Forms.Label();
             this.button2 = new System.Windows.Forms.Button();
+            this.rb_lib = new System.Windows.Forms.RadioButton();
+            this.rb_ass = new System.Windows.Forms.RadioButton();
             ((System.ComponentModel.ISupportInitialize)(this.num_ava_copy)).BeginInit();
             this.SuspendLayout();
             // 
@@ -92,11 +94,11 @@
             // txt_addby
             // 
             this.txt_addby.Font = new System.Drawing.Font("Verdana", 10.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txt_addby.Location = new System.Drawing.Point(126, 327);
+            this.txt_addby.Location = new System.Drawing.Point(126, 341);
             this.txt_addby.Name = "txt_addby";
             this.txt_addby.Size = new System.Drawing.Size(434, 29);
             this.txt_addby.TabIndex = 5;
-            this.txt_addby.Text = "Added By";
+            this.txt_addby.Text = "Enter Your Id";
             this.txt_addby.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txt_addby.MouseClick += new System.Windows.Forms.MouseEventHandler(this.txt_addby_MouseClick);
             this.txt_addby.TextChanged += new System.EventHandler(this.txt_addby_TextChanged);
@@ -105,7 +107,7 @@
             // 
             this.button1.BackColor = System.Drawing.Color.LightGreen;
             this.button1.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(173, 382);
+            this.button1.Location = new System.Drawing.Point(173, 396);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(326, 52);
             this.button1.TabIndex = 6;
@@ -168,11 +170,11 @@
             // 
             this.lbl_addby.AutoSize = true;
             this.lbl_addby.ForeColor = System.Drawing.Color.Red;
-            this.lbl_addby.Location = new System.Drawing.Point(135, 308);
+            this.lbl_addby.Location = new System.Drawing.Point(135, 322);
             this.lbl_addby.Name = "lbl_addby";
-            this.lbl_addby.Size = new System.Drawing.Size(78, 16);
+            this.lbl_addby.Size = new System.Drawing.Size(54, 16);
             this.lbl_addby.TabIndex = 13;
-            this.lbl_addby.Text = "Enter Name";
+            this.lbl_addby.Text = "Enter ID";
             this.lbl_addby.Visible = false;
             // 
             // button2
@@ -180,7 +182,7 @@
             this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
             this.button2.Font = new System.Drawing.Font("Times New Roman", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.button2.Location = new System.Drawing.Point(268, 440);
+            this.button2.Location = new System.Drawing.Point(268, 454);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(138, 51);
             this.button2.TabIndex = 7;
@@ -188,11 +190,35 @@
             this.button2.UseVisualStyleBackColor = false;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
+            // rb_lib
+            // 
+            this.rb_lib.AutoSize = true;
+            this.rb_lib.Location = new System.Drawing.Point(212, 315);
+            this.rb_lib.Name = "rb_lib";
+            this.rb_lib.Size = new System.Drawing.Size(80, 20);
+            this.rb_lib.TabIndex = 14;
+            this.rb_lib.TabStop = true;
+            this.rb_lib.Text = "Librarian";
+            this.rb_lib.UseVisualStyleBackColor = true;
+            // 
+            // rb_ass
+            // 
+            this.rb_ass.AutoSize = true;
+            this.rb_ass.Location = new System.Drawing.Point(368, 315);
+            this.rb_ass.Name = "rb_ass";
+            this.rb_ass.Size = new System.Drawing.Size(82, 20);
+            this.rb_ass.TabIndex = 15;
+            this.rb_ass.TabStop = true;
+            this.rb_ass.Text = "Assistant";
+            this.rb_ass.UseVisualStyleBackColor = true;
+            // 
             // Add_books
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(691, 514);
+            this.Controls.Add(this.rb_ass);
+            this.Controls.Add(this.rb_lib);
             this.Controls.Add(this.lbl_addby);
             this.Controls.Add(this.lbl_edition);
             this.Controls.Add(this.lbl_isbn);
@@ -230,5 +256,7 @@
         private System.Windows.Forms.Label lbl_edition;
         private System.Windows.Forms.Label lbl_addby;
         private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.RadioButton rb_lib;
+        private System.Windows.Forms.RadioButton rb_ass;
     }
 }

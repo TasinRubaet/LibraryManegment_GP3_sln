@@ -89,15 +89,16 @@ namespace LibraryManegment_GP3
         {
             err_reset();
             val();
-            string t,isbn, aut, ed, ad;
+            string t,isbn, aut, ed;
+            int ad
             t=txt_titel.Text;
             isbn = txt_isbn.Text;
             aut=txt_aut_name.Text;
-            ad = txt_addby.Text; 
+            ad = Convert.ToInt32(txt_addby.Text);
             ed=txt_edition.Text;
             double nm= Convert.ToDouble(num_ava_copy.Text);
 
-            if(valid(t,isbn, aut, ed, ad) == true)
+            if(valid(t,isbn, aut, ed, ad) == true && rb_lib.Checked)
             {
                 SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
                 conn.Open();
@@ -105,7 +106,20 @@ namespace LibraryManegment_GP3
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.ExecuteNonQuery();
 
-                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}\nIs added by:{ad}");//add to database
+                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}");//add to database
+            }
+            else if(valid(t,isbn, aut, ed,ad)) == true && rb_ass.Checked)
+            {
+                SqlConnection conn = new SqlConnection(@"Data Source=FUAD_KHAN\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;");
+                conn.Open();
+                string query = "INSERT INTO BOOK2(Title, AuthorName, ISBN, Edition, AvailableCopies, AddedByAID)  VALUES('" + t + "','" + aut + "','" + isbn + "','" + ed + "','" + nm + "','" + ad + "')";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.ExecuteNonQuery();
+                MessageBox.Show($"Book Title:{t}\nISBN:{isbn}");//add to database
+            }
+            else
+            {
+                MessageBox.Show("Please Fill All The Fields");
             }
         }
 
