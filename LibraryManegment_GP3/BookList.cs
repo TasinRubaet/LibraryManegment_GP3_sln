@@ -45,5 +45,10 @@ namespace LibraryManegment_GP3
             dataGridView1.DataSource = dt;
             dataGridView1.AutoGenerateColumns = true;
         }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

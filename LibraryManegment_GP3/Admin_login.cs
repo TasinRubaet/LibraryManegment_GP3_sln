@@ -74,7 +74,7 @@ namespace LibraryManegment_GP3
             string uname = txt_uname.Text;
             string pass = txt_pass.Text;
             val(uname, pass);
-            SqlConnection con = new SqlConnection();
+            /*SqlConnection con = new SqlConnection();
             con.ConnectionString = "Data Source=FUAD_KHAN\\SQLEXPRESS;Initial Catalog=Fuad;Integrated Security=True;";
             SqlCommand cmd = new SqlCommand();
             cmd.Connection = con;
@@ -82,8 +82,8 @@ namespace LibraryManegment_GP3
             SqlDataAdapter da = new SqlDataAdapter(cmd);
             DataSet ds= new DataSet();
             da.Fill(ds);
-            if (ds.Tables[0].Rows.Count != 0)
-            //if(valid(uname, pass) == true && uname == "asdf" && pass == "1234")
+            if (ds.Tables[0].Rows.Count != 0)*/
+            if(valid(uname, pass) == true && uname == "asdf" && pass == "1234")
             {
                 MessageBox.Show("Login successful");
                 this.Hide();
