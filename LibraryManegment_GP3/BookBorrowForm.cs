@@ -88,7 +88,8 @@ namespace LibraryManegment_GP3
                         cmd2.ExecuteNonQuery();
                         trans.Commit();
 
-                        MessageBox.Show("Book Borrow Successful");
+                        BorrowSuccessfulForm form = new BorrowSuccessfulForm();
+                        form.ShowDialog();
 
                         SelectedISBN = "";
                         txtBname.Text = "";
