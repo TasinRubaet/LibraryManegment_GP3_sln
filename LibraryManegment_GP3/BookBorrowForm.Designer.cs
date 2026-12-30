@@ -155,10 +155,11 @@
             // button1
             // 
             this.button1.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.button1.Cursor = System.Windows.Forms.Cursors.Hand;
             this.button1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.button1.Location = new System.Drawing.Point(648, 68);
+            this.button1.Location = new System.Drawing.Point(648, 65);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(60, 24);
+            this.button1.Size = new System.Drawing.Size(91, 27);
             this.button1.TabIndex = 30;
             this.button1.Text = "Search";
             this.button1.UseVisualStyleBackColor = false;
